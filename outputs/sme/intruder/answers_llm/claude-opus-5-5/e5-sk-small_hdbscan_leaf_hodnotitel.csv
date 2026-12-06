@@ -1,0 +1,71 @@
+cluster,words,rater_answer
+0,"letecký, boeing, leta, lietadlo, odsúdiť, ryanair",odsúdiť
+1,"prenos, etap, video, onlin, sagan, teplota",teplota
+2,"lídro, celkový, záverečný, vyhrať, klub, etap",klub
+3,"finál, materský, postúpiť, cibulková, kolo, slovenko",materský
+4,"pôsobiť, prestúpiť, drucker, hráč, klub, tréner",drucker
+5,"apple, slovan, zápas, tipsport liga, slovana, liga",apple
+6,"bundeslig, vojac, ligua, český liga, liga, gól",vojac
+7,"streliť, slovan, gól, zápas, prehrať, finál",finál
+8,"tenista, turnaj, finál, materský, zdolať, martin",materský
+9,"vojac, gajdoš, slovenský vojac, vojenský, zraniť, misia",zraniť
+10,"španielsky, komentár, minúta minúta, reakcia, stĺpček, minúta",španielsky
+11,"stipček, stĺpček, komentár, petra, eurokomisia, stipček petra",eurokomisia
+12,"vydať výstrah, vydať, meteorológ, búrka, výstrah, výbuch",výbuch
+13,"stupeň, teplota, vlna horúčav, celzia, eurokomisia, stupeň celzia",eurokomisia
+14,"sýrii, kvalita potravina, kvalita, eú, potravina, eurokomisia",sýrii
+15,"sexuálny, cirkev, tip, kňaz, pápež, františek",tip
+16,"mäso, brazílsky, zviera, slovensko, salmonel, erdogan",erdogan
+17,"merkelová, nemecko, výstrah, nemecký, kancelárka, merkelov",výstrah
+18,"poľský, lajčák, maďarský, človek, maďarsko, orbán",človek
+19,"turecký, rakúsky, stipček petra, erdogan, turecko, tureck",stipček petra
+20,"nezávislosť, katalánsky, španielsky, katalánska, puigdemont, teplota",teplota
+21,"brexit, brexita, britský, tip, únia, británia",tip
+22,"ekonomika, britský, investícia, firma, more, brexit",more
+23,"vojenský, venezuel, guaidó, maduro, opozícia, venezuelský",vojenský
+24,"ruský, putin, ukrajinský, rusko, ukrajina, islamský štát",islamský štát
+25,"vek, žiť, kniha, čitateľ, tvorba dieťa, tvorba",vek
+26,"princezná, lesný požiar, britský, princ, william, kráľovná",lesný požiar
+27,"podcast, smeru, ránodobrý ráno, ránodobrý, ropa, ráno",ropa
+28,"planéta, tréner, záber, zem, mesiac, nasa",tréner
+29,"facebook, fotka, hacker, liga, používateľ, pokut",liga
+30,"prezident, volkswagen, auto, vyrábať, suv, model",prezident
+31,"smartfón, patent, apple, zraniť človek, samsung, mobil",zraniť človek
+32,"demonštrant, hongkong, polícia, protest, minúta, protestovať",minúta
+33,"macronov, le, macron, poplatok, francúzsky, penová",poplatok
+34,"srdce, choroba, žena, vedec, mozog, zraniť",zraniť
+35,"zem, necht, zdravý, spýtať, práca, tip",zem
+36,"tip, lajčák, dovolenka, hotel, komerčný, zámok",lajčák
+37,"banka, choroba, eurozón, dlh, grécko, grécky",choroba
+38,"daňový, slovensko, bývanie, raj, model, slovák",model
+39,"čína, clo, usa, obchodný, čín, sýria",sýria
+40,"iránsky, dohoda, beblavý, arábia, jadrový, irán",beblavý
+41,"stipček petra, banka, úrokový, centrálny banka, centrálny, sadzba",stipček petra
+42,"cena, ropa, ligua, zisk, cena ropa, klesnúť",ligua
+43,"nezamestnanosť, percent, počet, miera nezamestnanosť, streliť, práca",streliť
+44,"inflácia, percent, lajčák, rast, ekonomika, eurozón",lajčák
+45,"bratislava, bratislavský, eur, macron, mesto, doprava",macron
+46,"správa, vyšetrovanie, trumpov, teplota, rus, trump",teplota
+47,"americký prezident, trumpov, matovič, trumpa, trump, prezident",matovič
+48,"ropa, škôlka, materský, škola, materský škola, petržalka",ropa
+49,"more, loda, loď, františek, migrant migrant, migrant",františek
+50,"dieťa, vedec, škola, učiteľ, žiak, školstvo",vedec
+51,"zdravotníctvo, vek, poplatok, pacient, nemocnica, drucker",vek
+52,"lekár, ambulantný, ambulancia, zdravotníctvo, pohotovostný, policajný",policajný
+53,"fico, kisko, prezident, sr, novela, stipček",stipček
+54,"vek, vek zomrieť, lietadlo, zomrieť, zomrieť vek, gitarista",lietadlo
+55,"muž, špionáž, väzenie, nezamestnanosť, odsúdiť, trest",nezamestnanosť
+56,"súd, trestný, apple, prípad, kauza, vražda",apple
+57,"izraelskí, palestínčan, hamas, izrael, izraelskí vojac, lekár",lekár
+58,"šéf, pellegrin, kauza, gašpar, policajný prezident, policajný",pellegrin
+59,"asad, sýria, človek, sýrsky, sýrii, turecko",človek
+60,"babiš, babiša, vláda, útočník, zeman, čssd",útočník
+61,"zraniť človek, továreň, zraniť, človek, brexita, výbuch",brexita
+62,"polícia, streľba, muž, ryanair, policajt, útočník",ryanair
+63,"islamský, štát, dobyť, islamský štát, sýrsky, trumpov",trumpov
+64,"človek, taliban, gašpar, útok, prihlásiť, zahynúť",gašpar
+65,"dankov, andrej, tip, matovič, danko, andrej danko",tip
+66,"lesný, lesný požiar, bojovať, požiar, model, hasič",model
+67,"vyžiadať, indii, autobus, človek, nehoda, pohotovostný",pohotovostný
+68,"kandidát ústavný, tip, ústavný sudca, kandidát, sudca, ústavný",tip
+69,"kdh, firma, voľba, truban, strana, beblavý",firma

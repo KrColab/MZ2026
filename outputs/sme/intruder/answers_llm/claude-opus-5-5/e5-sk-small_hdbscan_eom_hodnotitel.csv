@@ -1,0 +1,57 @@
+cluster,words,rater_answer
+0,"etap, tour, video, vyhrať, nehoda, sagan",nehoda
+1,"slovenský, zápas, gól, slovák, liga, katalánsky",katalánsky
+2,"boeing, lietadlo, leta, letecký, vojac, ryanair",vojac
+3,"vojac, sýria, misia, slovenský vojac, gajdoš, vojenský",sýria
+4,"komentár, stĺpček, policajt, minúta minúta, minúta, reakcia",policajt
+5,"čín, stipček, stĺpček, komentár, petra, stipček petra",čín
+6,"výstrah, františek, meteorológ, búrka, stupeň, teplota",františek
+7,"eurokomisia, kvalita, potravina, eú, kvalita potravina, vojac",vojac
+8,"kňaz, pápež, cirkev, izrael, sexuálny, františek",izrael
+9,"nelegálny, zviera, stipček petra, salmonel, brazílsky, mäso",stipček petra
+10,"merkelová, kancelárka, nemecký, františek, nemecko, merkelov",františek
+11,"lajčák, maďarsko, orbán, maďarský, britský, poľský",britský
+12,"rakúsky, turecko, erdogan, stupeň, turecký, tureck",stupeň
+13,"katalánsky, katalánska, centrálny, puigdemont, nezávislosť, španielsky",centrálny
+14,"únia, británia, reakcia, britský, brexit, brexita",reakcia
+15,"investícia, petra, brexit, firma, ekonomika, britský",petra
+16,"venezuelský, venezuel, guaidó, maduro, opozícia, cena",cena
+17,"putin, rusko, ruský, ukrajina, ukrajinský, vedec",vedec
+18,"kniha vyjsť, zraniť človek, kniha, čitateľ, tvorba, žiť",zraniť človek
+19,"princ william, princezná, britský, kráľovná, eurokomisia, princ",eurokomisia
+20,"bratislava, ránodobrý ráno, ránodobrý, podcast, ráno, smeru",bratislava
+21,"nasa, záber, väzenie, zem, mesiac, planéta",väzenie
+22,"mozog, dovolenka, tip, vedec, trest, dokázať",trest
+23,"používateľ, pokut, puigdemont, hacker, facebook, fotka",puigdemont
+24,"volkswagen, vyrábať, poslanec, model, suv, auto",poslanec
+25,"samsung, apple, mobil, smartfón, španielsky, zariadenie",španielsky
+26,"hongkong, polícia, protestovať, demonštrant, pohotovostný, protest",pohotovostný
+27,"le, reakcia, macronov, macron, penová, francúzsky",reakcia
+28,"grécko, banka, eurozón, stipček petra, grécky, dlh",stipček petra
+29,"izraelskí vojac, percent, slovensko, banka, bývanie, daňový",izraelskí vojac
+30,"čín, usa, obchodný, protestovať, clo, čína",protestovať
+31,"trumpov, americký, trumpa, trump, merkelová, prezident",merkelová
+32,"dohoda, jadrový, irán, policajt, iránsky, arábia",policajt
+33,"centrálny banka, európsky centrálny, sadzba, autobus, centrálny, banka",autobus
+34,"zisk, stupeň, klesnúť, cena, ropa, cena ropa",stupeň
+35,"percent, kniha, nezamestnanosť, miera nezamestnanosť, práca, klesnúť",kniha
+36,"eurozón, nezamestnanosť, inflácia, percent, ekonomika, rast",nezamestnanosť
+37,"eur, bratislava, mesto, bratislavský, čín, doprava",čín
+38,"materský škola, petržalka, kňaz, materský, škôlka, škola",kňaz
+39,"loď, maduro, migrant, loda, migrant migrant, more",maduro
+40,"britský, žiak, školstvo, učiteľ, dieťa, škola",britský
+41,"poplatok, pacient, nemocnica, zdravotníctvo, palestínčan, drucker",palestínčan
+42,"pohotovostný, zdravotníctvo, lekár, ambulantný, brexit, ambulancia",brexit
+43,"fico, novela, stipček, kisko, sr, prezident",stipček
+44,"vláda, materský, poslanec, kandidát, danko, strana",materský
+45,"gitarista, smartfón, vek zomrieť, autor, zomrieť, vek",smartfón
+46,"odsúdiť, reakcia, trest, špionáž, muž, väzenie",reakcia
+47,"prípad, vražda, reakcia, kauza, súd, trestný",reakcia
+48,"ráno, izraelskí, izraelskí vojac, palestínčan, izrael, hamas",ráno
+49,"asad, požiar, sýrii, sýrsky, turecko, sýria",požiar
+50,"továreň, demonštrant, výbuch, človek, zraniť človek, zraniť",demonštrant
+51,"migrant, polícia, policajt, streľba, muž, útočník",migrant
+52,"sýrsky, stupeň, islamský štát, štát, islamský, mesto",stupeň
+53,"taliban, stipček petra, útok, výbuch, zahynúť, človek",stipček petra
+54,"lesný, hasič, bojovať, požiar, lesný požiar, odsúdiť",odsúdiť
+55,"františek, vyžiadať, človek, autobus, indii, nehoda",františek

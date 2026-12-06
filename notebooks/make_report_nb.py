@@ -22,6 +22,9 @@ nb.cells = [
     md("## Citlivosť UMAP + HDBSCAN a ablácia prefixu (SMESum)"),
     code("pd.read_csv(out / 'sensitivity.csv')"),
     code("pd.read_csv(out / 'prefix_ablation.csv')"),
+    md("## Doplnkové analýzy: AMI, NPMI, férové porovnanie, HDBSCAN naprieč seedmi (SMESum)"),
+    code("extra = out / 'extra' / 'extra_tables.md'\n"
+         "display(Markdown(extra.read_text())) if extra.exists() else print('Spustite: uv run python -m src.extra --dataset sme')"),
     md("## Kontrolný benchmark: 20 Newsgroups"),
     code("out_20ng = cfg['paths']['outputs'] / '20ng'\n"
          "if (out_20ng / 'metrics.csv').exists():\n"

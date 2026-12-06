@@ -1,0 +1,11 @@
+method,raters,precision_mean,precision_std,agreement
+e5-sk-small_hdbscan_eom,1,1.0,,
+e5-sk-small_hdbscan_leaf,1,0.9857142857142858,,
+e5-sk-small_kmeans_k12,1,1.0,,
+e5-sk-small_kmeans_k3,1,1.0,,
+me5-large-instruct_hdbscan_eom,1,0.9908256880733946,,
+me5-large-instruct_hdbscan_leaf,1,1.0,,
+me5-large-instruct_kmeans_k12,1,1.0,,
+me5-large-instruct_kmeans_k2,1,0.5,,
+tfidf_kmeans_k12,1,0.9166666666666666,,
+tfidf_kmeans_k30,1,0.8333333333333334,,

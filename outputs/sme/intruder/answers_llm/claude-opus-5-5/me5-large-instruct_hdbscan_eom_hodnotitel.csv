@@ -1,0 +1,110 @@
+cluster,words,rater_answer
+0,"vyhrať, video, školstvo, etap, tour, sagan",školstvo
+1,"františek, cirkev, kňaz, pápež, biskup, energia",energia
+2,"migrácia, azyl, more, utečenec, slovenka, migrant",slovenka
+3,"klíma, orbán, klimatický, zmena, ľadovec, klimatický zmena",orbán
+4,"kráľovský, princezná, pléň, kráľovná, princ, harry",pléň
+5,"zápas, ms, vlhová, získať, medaila, preteky",zápas
+6,"me, tajfún, slovenka, druhý zápas, volejbalistka, prehrať",tajfún
+7,"hasič, človek, výbuch, požiar, zraniť, lesný",lesný
+8,"lesný požiar, požiar, hasič, macron, ostrov, lesný",macron
+9,"diaľnica, auto, tenista, zraziť, autobus, nehoda",tenista
+10,"lietadlo, pilot, vrtuľník, energia, zrútiť, havarovať",energia
+11,"manželstvo, rodina, čečensko, homosexuálny, ukradnúť, homosexuál",ukradnúť
+12,"set, kužmová, postúpiť, tenista, cibulková, slovenko",tenista
+13,"tenista, slovenský tenista, manchester, turnaj, postúpiť, federer",manchester
+14,"ubera, taxislužba, autobus, taxikár, uber, taxík",autobus
+15,"planéta, manželstvo, vesmír, zem, sonda, vesmírny",manželstvo
+16,"tajfún, hurikán, záplava, obetie, zasiahnuť, iránsky",iránsky
+17,"zemetrasenie, otras, silný zemetrasenie, zasiahnuť, zasiahnuť zemetrasenie, film",film
+18,"jadrový elektrárňa, turecký, elektrárňa, energia, jadrový, elektrina",turecký
+19,"materský škola, materský, dieťa, škola, vesmírny, škôlka",vesmírny
+20,"guaidó, škola, školstvo, žiak, učiteľ, lubyová",guaidó
+21,"stupeň, stupeň celzia, vražda kuciak, teplota, horúčava, celzia",vražda kuciak
+22,"búrka, hmla, stupeň, výstrah, minister obrana, meteorológ",minister obrana
+23,"hrob, stopách dávny, súkromie, stopách, holokausta, dávny",súkromie
+24,"prehľad, mobil, ukrajinský, apple, technologický, smartfón",ukrajinský
+25,"spoločnosť, boeing, letecký, airbus, ukradnúť, lietaľlo",ukradnúť
+26,"ruský, výstavba plynovod, plynovod, dodávka, štrajk, plyn",štrajk
+27,"súkromie, zraziť, sociálny sieť, facebook, údaj, používateľ",zraziť
+28,"hacker, ruský hacker, ukradnúť, homosexuál, dát, kybernetický",homosexuál
+29,"prezident, spevák, zomrieť, gitarista, speváčka, koncert",prezident
+30,"zviera, detský, chovateľ, zdravotníctvo, zoo, pes",zdravotníctvo
+31,"voda, životný prostredie, prales, plastový, školstvo, odpad",školstvo
+32,"trest, ms, zápas, štát, slovák, slovensko",trest
+33,"mesto, inteligentný mesto, lietadlo, inteligentný, samospráva, rozvoj",lietadlo
+34,"haščák, rezník, rtvs, vysielanie, televízia, podcast",haščák
+35,"brexit, britský, ústavný, brexita, británia, dohoda",ústavný
+36,"tip, komerčný, turista, hotel, slovák, dovolenka",slovák
+37,"ryanair, leta, centrálny, letecký, letisko, let",centrálny
+38,"výrobok, víno, nhl, kvalita potravina, mäso, potravina",nhl
+39,"stopách, ropa, barel, cena ropa, cena, zlato",stopách
+40,"spoločnosť, čistý zisk, set, zisk, tržba, firma",set
+41,"dôchodok, dôchodkový, dôchodec, sociálny, zem, penzia",zem
+42,"nezamestnanosť, minimálny, turista, práca, mzda, minimálny mzda",turista
+43,"film, režisér, herec, európsky centrálny, zomrieť, filmový",európsky centrálny
+44,"literatúra, preklad, kniha, plynovod, čitateľ, spisovateľka",plynovod
+45,"chrípka, zaznamenať, epidémia, očkovanie, lekár, osýpok",lekár
+46,"škoda, auto, zraziť, výroba, psa, renault",zraziť
+47,"zisk, maľba, výstava, umenie, dielo, fotograf",zisk
+48,"kryptomen, fico, bitcoina, kurz bitcoina, kurz, bitcoin",fico
+49,"starý, nemocnica, hoax, dezinformačný, šíriť, hoaxy",nemocnica
+50,"izrael, elektrický auto, vozidlo, elektromobil, auto, elektrický",izrael
+51,"autosalón, cibulková, model, suv, auto, predstaviť",cibulková
+52,"bratislava, homosexuál, námestie, parkovací, mestský, mesto",homosexuál
+53,"oprava, bratislava, most, doprava, dopravný, rakto",rakto
+54,"zasiahnuť, zdravotný, drucker, zdravotníctvo, lekár, nemocnica",zasiahnuť
+55,"akciový, burza, auto, akciový trh, americký akciový, trh",auto
+56,"priznanie, daňový, daň, zákon, dph, televízia",televízia
+57,"narodiť, žena, dieťa, pôrod, maternica, zem",zem
+58,"mozog, rakovina, krv, dph, srdce, vedec",dph
+59,"zápas, boston, zápas zápas, nhl, hráč, droga",droga
+60,"gól, boeing, zápas, slovan, liga, žilina",boeing
+61,"byt, nehnuteľnosť, ukrajinský, úver, bývanie, hypoték",ukrajinský
+62,"hosťovanie, pôsobiť, trnava, klub, úver, hráč",úver
+63,"deficit, schodok, rozpočet, financie, rozpočtový, fico",fico
+64,"inflácia eurozón, exprezident, zrýchliť, eurozón, cena, inflácia",exprezident
+65,"gól, epidémia, liverpool, výsledok, liga, ligua",epidémia
+66,"bayerna, manchester, ryanair, arsenal, barcelon, united",ryanair
+67,"potravina, európsky centrálny, centrálny banka, eurozón, banka, grécko",potravina
+68,"irán, jadrový, jadrový dohoda, dohoda, homosexuál, iránsky",homosexuál
+69,"harry, klesnúť, vzrásť, rast, percent, ekonomika",harry
+70,"slovenka, zisk, bankový, bankový sektor, sektor, banka",slovenka
+71,"centrálny, sadzba, centrálny banka, banka, obchodný, úrokový sadzba",obchodný
+72,"exprezident, korupčný, väzenie, herec, súd, korupcia",herec
+73,"opozícia, guaidó, klub, venezuelský, venezuel, maduro",klub
+74,"hongkong, protest, demonštrant, čín, hongkonský, teplota",teplota
+75,"ruska, trh, špionáž, ukrajinský, ruský, tajný služba",trh
+76,"usa, obchodný, čínsky, čín, clo, eurozón",eurozón
+77,"turecký, novinár, suv, turecko, erdogan, tureck",suv
+78,"trump, americký prezident, prezident, trumpov, izraelský, trumpa",izraelský
+79,"severný kórea, kim, kórea, kľdr, severný, ukradnúť",ukradnúť
+80,"pásmo, izraela, izrael, zem, palestínčan, izraelský",zem
+81,"chorvátsko, princ, únia, vzťah, schengena, srbsko",princ
+82,"ruský, trumpov, putina, putin, protest, chodorkovský",trumpov
+83,"násilie, eú, únia, európsky komisie, európsky, juncker",násilie
+84,"katalánsky, elektrárňa, španielsky, nezávislosť, puigdemont, katalánska",elektrárňa
+85,"násilie, demonštrant, lesný požiar, štrajk, protest, štrajka",lesný požiar
+86,"trestný, prokuratúra, kauza, súd, oznámenie, severný",severný
+87,"ukrajina, ukrajinský, ukrajine, penová, donbas, porošenko",penová
+88,"trnka, kočner, nahrávka, gorily, haščák, mzda",mzda
+89,"auto, policajt, polícia, policajný prezident, policajný, inšpekcia",auto
+90,"stoltenberg, dieťa, severný macedónsko, nato, rusko, základňa",dieťa
+91,"vražda kuciak, cena, vražda, novinára, kuciak, prípad",cena
+92,"rast, obrana, vojenský, gajdoš, misia, minister obrana",rast
+93,"dolet, zmluva, rakto, raketa, brexit, likvidácia rakto",brexit
+94,"únia, volieb, prezidentský, prezidentský voľba, prezident, voľba",únia
+95,"macron, le, penov, penová, macronov, vražda kuciak",vražda kuciak
+96,"trest smrť, kokaín, drogový, droga, výroba, marihuan",výroba
+97,"maďarský, vláda, orbán, maďarsko, orbána, ekonomika",ekonomika
+98,"merkelov, kancelárka, strana, merkelová, grécko, voľba",grécko
+99,"holokausta, súd, ústavný súd, sudca, ústavný, súdny",holokausta
+100,"sýrsky, turecko, daň, turecký, sýrii, sýria",daň
+101,"viskupič, umenie, parlament, poslanec, pléň, návrh",umenie
+102,"civilista, obrana, iracký, islamský, štát, islamský štát",obrana
+103,"afganistane, militant, druhý zápas, samovražedný, taliban, útok",druhý zápas
+104,"čistý zisk, teroristický, terorizmus, útok, muž, útočník",čistý zisk
+105,"zastreliť, muž, streľba, polícia, útočník, kim",kim
+106,"minúta, súkromie, reakcia, gašpar, matovič, fico",súkromie
+107,"kisko, kandidátka, voľba, strana, kandidát, európsky centrálny",európsky centrálny
+108,"zeman, čssd, ano, babiš, vláda, otras",otras

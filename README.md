@@ -14,6 +14,22 @@ uv run mlflow ui --backend-store-uri sqlite:///mlflow.db   # záznam behov
 
 Voliteľne len jeden model: `--models e5-sk-small`.
 
+Doplnkové analýzy (AMI, koherencia NPMI, férové porovnanie KMeans vs. HDBSCAN, HDBSCAN naprieč seedmi,
+silhouette TF-IDF pre k = 2..60) — spúšťať po hlavnom behu, výstup v `outputs/<dataset>/extra/`:
+
+```bash
+uv run python -m src.extra --dataset sme
+uv run python -m src.extra --dataset 20ng
+```
+
+Test vniknutého slova: hodnotiteľ vyplní stĺpec `rater_answer` v kópii hárkov `outputs/<dataset>/intruder/*_hodnotitel.csv`
+a uloží ich do `outputs/<dataset>/intruder/answers/<meno>/`. Vyhodnotenie (presnosť a zhoda hodnotiteľov):
+
+```bash
+uv run python -m src.intruder_score --dataset sme
+uv run python -m src.intruder_score --dataset sme --answers answers_llm   # automatizovaný hodnotiteľ (LLM), oddelene
+```
+
 ## Čo beh vytvorí (`outputs/<dataset>/`)
 
 | Súbor | Obsah |
@@ -41,6 +57,7 @@ Natrénované modely (KMeans, UMAP, HDBSCAN s `prediction_data=True`) sú v `dat
 
 `src/data.py` načítanie · `src/preprocess.py` čistenie a lematizácia · `src/embed.py` TF-IDF/LSA a embeddingy ·
 `src/cluster.py` KMeans, UMAP + HDBSCAN, priradenie nových dokumentov · `src/describe.py` c-TF-IDF a test vniknutého slova ·
-`src/evaluate.py` metriky · `src/viz.py` grafy · `src/run.py` celý experiment.
+`src/evaluate.py` metriky · `src/viz.py` grafy · `src/run.py` celý experiment ·
+`src/extra.py` doplnkové analýzy · `src/intruder_score.py` vyhodnotenie testu vniknutého slova.
 
 LLM názvy zhlukov (`describe.llm_name`) sú zatiaľ stub, stĺpec „Názov“ sa dopĺňa ručne.
